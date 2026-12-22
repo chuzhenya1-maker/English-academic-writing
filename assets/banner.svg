@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#111c35"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="380" rx="20" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="377" rx="18.5" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Subtle Grid Lines -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.55">
+    <line x1="0" y1="76" x2="1200" y2="76"/>
+    <line x1="0" y1="152" x2="1200" y2="152"/>
+    <line x1="0" y1="228" x2="1200" y2="228"/>
+    <line x1="0" y1="304" x2="1200" y2="304"/>
+    <line x1="240" y1="0" x2="240" y2="380"/>
+    <line x1="600" y1="0" x2="600" y2="380"/>
+    <line x1="960" y1="0" x2="960" y2="380"/>
+  </g>
+
+  <!-- Top Accent Bar -->
+  <rect x="70" y="44" width="116" height="28" rx="14" fill="#0ea5e9" fill-opacity="0.16" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="128" y="63" text-anchor="middle" fill="#38bdf8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" letter-spacing="0.6">AGENT SKILL v1.0</text>
+
+  <rect x="200" y="44" width="214" height="28" rx="14" fill="#10b981" fill-opacity="0.14" stroke="#34d399" stroke-width="1.2"/>
+  <text x="307" y="63" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Zero Hallucination · Zero Dependencies</text>
+
+  <!-- Main Title -->
+  <text x="70" y="128" fill="#f8fafc" font-family="'Georgia', 'Times New Roman', serif" font-size="48" font-weight="700" letter-spacing="-0.5">English-academic-writing</text>
+  <rect x="70" y="146" width="520" height="3.5" rx="2" fill="url(#accent)"/>
+
+  <!-- Subtitle -->
+  <text x="70" y="186" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="500">证据边界驱动的英文学术写作、精修、整稿核查与审稿回复 Skill</text>
+  <text x="70" y="216" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15">Evidence sets both the ceiling and the floor — never overclaim beyond your data, never flinch when evidence is strong.</text>
+
+  <!-- Three Calibration Cards -->
+  <!-- Left: Anti-Overclaim -->
+  <rect x="70" y="246" width="335" height="98" rx="12" fill="url(#cardBg)" stroke="#ef4444" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="90" y="274" fill="#fca5a5" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700">✕  拦截越界吹嘘与事实幻觉</text>
+  <text x="90" y="298" fill="#94a3b8" font-family="Consolas, 'Courier New', monospace" font-size="12.5">p = 0.89 ≠ "equivalent safety"</text>
+  <text x="90" y="320" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12.5">冲突分母/日期自动隔离，零脑补软件与引文</text>
+
+  <!-- Center: Core Engine -->
+  <rect x="432" y="246" width="336" height="98" rx="12" fill="url(#cardBg)" stroke="#38bdf8" stroke-opacity="0.75" stroke-width="1.5"/>
+  <text x="452" y="274" fill="#7dd3fc" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700">✓  双向证据校准 · 10 大按需模块</text>
+  <text x="452" y="298" fill="#e2e8f0" font-family="Consolas, 'Courier New', monospace" font-size="12.5">Proposal → IMRaD → Check → Rebuttal</text>
+  <text x="452" y="320" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12.5">内置确定性摘要计词器 + 四级编辑权限锁</text>
+
+  <!-- Right: Anti-Defensive -->
+  <rect x="795" y="246" width="335" height="98" rx="12" fill="url(#cardBg)" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="815" y="274" fill="#6ee7b7" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700">⚡ 拒绝病态“防御性写作”</text>
+  <text x="815" y="298" fill="#94a3b8" font-family="Consolas, 'Courier New', monospace" font-size="12.5">RCT p&lt;0.001 → "significantly reduced"</text>
+  <text x="815" y="320" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12.5">强证据不叠 may/might，恶评反驳无错绝不道歉</text>
+</svg>

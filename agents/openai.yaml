@@ -1,0 +1,4 @@
+interface:
+  display_name: "English-academic-writing"
+  short_description: "基于严格证据边界起草、重组、润色和核查英文学术论文章节与投稿返修文书"
+  default_prompt: "请用 $english-academic-writing 根据所附材料写一版英文摘要，并单列还需要核对的信息。"
