@@ -134,7 +134,5 @@ $english-academic-writing
 | 收束论证，压缩摘要，整理引用 | [结论](references/conclusion.md) · [摘要与参考文献](references/abstract-references.md) |
 | 写投稿信、致谢和审稿回复 | [投稿通信](references/submission.md) |
 
-<details>
-
 
 [English-academic-writing v1.0](https://github.com/chuzhenya1-maker/English-academic-writing/releases/tag/v1.0) · [English README](README_EN.md) · [MIT License](LICENSE)
