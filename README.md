@@ -8,9 +8,7 @@
   <a href="https://github.com/chuzhenya1-maker/English-academic-writing/releases/download/v1.0/English-academic-writing-v1.0.zip"><strong>下载 Codex 版 v1.0 ↓</strong></a>　·　<a href="#安装">安装</a>　·　<a href="#常用指令">常用指令</a>　·　<a href="#写作指南">写作指南</a>　·　<a href="README_EN.md">English</a>
 </p>
 
-## 同一组数据，怎样写出重点？
-
-两种算法一样快，但内存占用不同。读者最需要看到哪一处差异？
+## 同一组数据，论文怎样写突出重点？
 
 ```text
 $english-academic-writing
