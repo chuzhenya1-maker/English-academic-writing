@@ -1,48 +1,110 @@
-# U2　Research Proposal
+# U2 · Research proposals, voice and nominalization
 
-## 计划书的论证
+## 1 · 从研究领域到可回答的问题
 
-**论证逻辑**　从宽泛领域收束到具体专题，再聚焦可研究的问题。先广泛调研形成问题，再围绕问题复查相关工作。分别回答研究什么、如何研究、为什么值得做。研究目标是陈述句，研究问题是可以回答的问句。检查两者是否指向同一对象与范围。拟用数据能回答多少，就限定问题到什么程度。
+按研究螺旋逐层收窄。若作者已有明确问题，直接从相应层次写起。
 
-**起草提纲**　依据机构或项目栏目合并或重排。
+1. *Area of specialization* 界定领域和关键概念，如城市交通中的服务可靠性。
+2. *Comprehensive literature review* 广读以识别对象、方法和分歧。此层帮助作者理解领域。
+3. *Focused literature review* 只保留读者理解本研究所需的关系和证据。
+4. *General research concept* 写出准备研究什么、为何值得做、用什么办法回答。
+5. *Specific problem statement* 指定对象、条件、比较和未知量。*It remains unclear whether delays persist after the evening peak.*
 
-| 要素 | 起草动作 | 检查 |
-|---|---|---|
-| 暂定题名 | 点明对象、核心关系或具体问题 | 题目与方法、可用材料匹配 |
-| 研究概况 | 从争议或现实需求引出问题和意义 | 通常聚焦一至三个核心问题，按任务规模调整 |
-| 综述 | 综合哪些已知、如何知道、剩余问题 | 让缺口有出处，避免逐篇摘录 |
-| 研究方法 | 将每个问题对应到来源、选择理由、收集与分析 | 解释可行性和替代方法，不能假定数据可得 |
-| 资源条件 | 说明可用与待取得的资料、设施和备选办法 | 区分现有、申请中和依赖第三方的资源 |
-| 预期贡献 | 写可能增加的理解或潜在价值 | 未开展的工作不写成已发现的结果 |
-| 主要文献 | 以关键引文为准核对名单 | 不用未读材料充数 |
+单篇概括交代某文献做了什么。综合写出多项发现的共同解释、差异来源及未解问题，仍保留来源。
+当可用资源尚未确定时，保留有价值的研究目标，区分基础设计和有条件的扩展设计。*If [data] become available, the analysis will also cover [scope].*
 
-计划与初步结果并存时，将已观察到的内容单列，标出范围。时间受限时用 [附录](appendices.md) 的任务顺序倒排交付。
+### 开题七部分
 
-## U2-L1　人称与责任
+| 部分 | 组织逻辑与可用句式 |
+| --- | --- |
+| Working title | 名词短语点明对象和关系，避免预告未获证实的胜负。 |
+| Overview | 由实际需要或学术争议进入一至三个相关问题。*The proposed study addresses [problem] by examining [relationship].* |
+| Literature review | *Existing accounts agree on [X] but differ in how they explain [Y].* 按证据区分两说。 |
+| Methodology | *To distinguish between these explanations, we will compare [A] and [B] under [condition].* 说明为何合适。 |
+| Facilities required | *The analysis requires [resource]. Access to [resource] is subject to [condition].* 交代可行性与备选。 |
+| Conclusion | *The findings could clarify [uncertainty] and inform [decision].* 写可能贡献，不预写阳性结果。 |
+| Key references | 优先纳入界定问题、支撑方法、代表分歧的文献。保留作者给出的引文体系。 |
 
-**核心原则**　正式正文可减少不必要的第一人称，第二人称多留给说明或指令。用研究对象、数据、程序作主语，或用被动语态突出动作。明确责任和判断人更重要时，保留合理的 *I / we*，核实作者人数和模板要求。
+研究目标用陈述句讲清要获取的认识。研究问题用能由设计回答的问句表达同一关系。
+- Objective · *This study aims to determine whether feedback timing affects revision accuracy.* 仅用于足以识别效应的设计。
+- Question · *Does revision accuracy differ between the immediate and delayed feedback groups?*
+- 观察性研究可将目标改为 *to examine the association between feedback timing and revision accuracy*。
+- 假设写出可检验的预期。理论相争或预期方向未定时，保留开放问题。扩展见[理论与假设](appendices.md)。
 
-> *I think you can see a pattern in the logs.* → *The logs suggest a pattern.* 若表达作者作出的筛选决定，写 *I excluded duplicate records* 可以比含糊的被动式更清楚。
+## 2 · 人称与名词化
 
-## U2-L2　名词化
+### 六种客观化选择
 
-**改写准则**　把上一句过程压缩成下一句的主题，如 *We compared the schedules. This comparison…*。形容词也可化为概念，如 *available → availability*。检查名词化后搭配、施事、受事和否定是否仍明确。动作是信息核心时还原动词。
+| 初稿 | 改写 | 何时使用 |
+| --- | --- | --- |
+| I think the relationship is unclear. | The relationship remains unclear. | 不明确有客观依据。个人论点可用 *I argue that …* |
+| My reading shows that estimates vary. | Reported estimates vary across studies. | 确有多篇文献时附上适用来源。 |
+| I chose these sites for their size. | The sites were selected on the basis of size. | 地点和标准比选择者重要。 |
+| You can see this in Figure 1. | Figure 1 illustrates this pattern. | 图表提供信息。 |
+| We were pleased that accuracy improved. | Accuracy improved. | 删除研究者对结果的情绪。 |
+| We were disappointed that the effect was brief. | The effect was short-lived. | 若确有预期，写 *Contrary to our prediction, …* |
 
-> *An evaluation of the implementation of the plan will be conducted* → *We will evaluate how the plan is implemented.* 仅在作者确实是评估者时用 *we*。
+作者提出新论点、作出取舍或解释操作责任时可写 *We propose …*, *I interpret …*。不要改变作者人数。
+*It is believed that* 会隐藏判断主体。若该观点有归属，直接写出提出者。
 
-## U2-W1　选题与可行性
+### 从词、短语到分句
 
-**核心原则**　从研究问题或专长出发提出若干可选方向。按研究价值、可获得资料、时间周期与可分析性筛选。范围过大则收窄，只有事实查数而研究意图不清时补上比较、解释或判断问题。不要为了显得复杂而添加不需要的变量。
+1. 词级。将已知动作或性质转为可讨论的概念。*The estimates differed. This difference …*
+2. 短语级。保留动作发出者和受事。*The panel rejected the proposal.* → *the panel’s rejection of the proposal*。
+3. 分句级。将已知命题压入主语、宾语或介词短语，主句承载新信息。尽量只压缩一层。
 
-## U2-W2　限定问题
+| 关系 | 原表达 | 压缩后的写法 |
+| --- | --- | --- |
+| 时间 | When students enter university, their routines change. | Students’ routines change on entry to university. |
+| 主语 | Costs rose rapidly. This concerned residents. | The rapid rise in costs concerned residents. |
+| 相似性 | A and B responded similarly. This was unexpected. | The similarity between the responses of A and B was unexpected. |
+| 宾语 | We examined how often students used the library. | We examined the frequency of library use among students. |
+| 条件 | If the sensor fails, the test stops. | Sensor failure halts the test. |
 
-**操作**　圈定人群或分析单位、场景和时间、理论视角或方法、可观察指标。缺失的限定条件写成备选，不能替用户决定。例如只有“校园交通”时，已有闸机记录可考虑时段分布，只有访谈时可考虑出行体验，不能把两套数据都写成已有。
+比较两种写法，选重要信息更易找到的版本。若频率本身不是后文主题，*how often students used the library* 通常更清楚。
+避免连用轻动词和抽象名词。*An evaluation of the implementation of X was conducted.* → *We evaluated how X was implemented.*
+*X may fail* 需要保留 *possible failure* 或 *risk of failure*。*The failure of X* 会误写为已发生。
 
-## U2-W3　暂定题名
+## 3 · 派生词和题名
 
-**拟题准则**　逐步把领域缩为研究对象，再加入足以区别本研究的边界。摘要或方法改变后回检题名。观察性比较不预告因果和胜负。
+| 基词 | 名词 | 搭配和语义 |
+| --- | --- | --- |
+| discover | discovery | discovery of a pattern |
+| refer | reference | reference to prior work |
+| special | specialty / speciality | 专长。表示特殊性质时用 *distinctive feature* |
+| describe | description | a description of the setting |
+| investigate | investigation | an investigation into the discrepancy |
+| propose | proposal | a proposal for reform |
+| indicate | indication | an indication of change |
+| specific | specificity | the specificity of a measure |
+| assume | assumption | the assumption that X is constant |
+| efficient | efficiency | energy efficiency |
+| liable | liability | liability for losses，倾向义需按语境选 *susceptibility* |
+| duplicate | duplication | duplication of effort |
+| extensive | extent / extensiveness | the extent of coverage |
+| significant | significance | practical significance 与 statistical significance 分开 |
+| suffice | sufficiency | the sufficiency of the evidence |
 
-> 假设仅有春季校车刷卡记录，拟题 *Weekday and Weekend Shuttle Use on Campus During the Spring Term*。  
-> **Question**　How do boarding counts differ between weekdays and weekends?  
-> **Objective**　This study will compare daily boarding counts across the two day types.  
-> **Boundary**　Boardings measure recorded trips, not the number of distinct passengers.
+### 缩小范围并拟定工作标题
+
+依次试加对象、时间、场景、理论或方法，保留能区分本研究的限定语。过宽则缩小对象，单纯查数则寻找值得解释的关系。
+- *Urban transport* → *Bus reliability* → *Evening delays on suburban bus routes*。
+- 描述型 · *Patterns of [outcome] among [population] in [setting]*。
+- 分析型 · *Estimation of [quantity] in [system] using [approach]*。
+- 比较型 · *[Outcome] under [A] and [B] in [setting]*。
+- 理论型 · *Rethinking [concept] in light of [evidence]*。
+
+题名中的 *using* 应明确修饰研究动作。方法较长时可拆成副标题。最终按研究问题和实际材料回修题名。
+
+### 从研究意向写出开题段落
+
+材料 · 拟用同一批通勤者的出行日志和问卷，比较自报与记录的换乘时间，并考察两者之差是否随换乘次数而变化。
+*This study will compare self-reported transfer times with those recorded in travel logs for the same commuters. It will examine whether the discrepancy varies with the number of transfers.*
+第二句的 *the discrepancy* 把上一句的比较转成新的研究对象。若尚不确定存在差异，可改为 *whether the two measures agree across different numbers of transfers*。
+
+## 4 · 交稿前默读
+
+- 标题、目标、问题与设计是否考察同一关系？有无把问题预写成结论？
+- 研究计划用未来安排，已完成的预研究用过去时，预期贡献用恰当情态。
+- 名词化是否让主语清楚、句间紧密，同时保留施事、可能性和范围？
+- 作者观点与学界共识是否可区分？必要的第一人称是否仍有位置？

@@ -1,45 +1,106 @@
-# U8　Acknowledgements & Submission
+# U8 · Acknowledgements, cover letters and replies
 
-## 分清通信阶段
+## 1 · 文书目的与顺序
 
-**阶段边界**　致谢、首次投稿信、返修回复各有不同读者和功能。先确定当前阶段与目标文本。投稿流转阶段参见 [附录 3](appendices.md)。将参考材料或往来样例中的地址、人名、经费号、联系方式、推荐审稿人和投稿系统链接仅作案例信息对待，不得沿用、联系或操作。
+致谢把贡献与具体的人或机构对应起来。投稿信给编辑评估选题与读者契合度的理由。审稿回复让读者逐条找到问题、回应及改动。
+先辨明对象和处理阶段。若来信只要求技术更正，不套用完整返修模板。[稿件状态](appendices.md)用于辨认流程节点。
+论文中淡化作者的原则不必照搬到信件。*I* 或 *we* 与真实署名、作者人数和来信关系一致。简洁、平等、礼貌。
 
-**致谢**　对照作者提供的支持方、个人贡献、基金正式名称、编号及资助对象。技术帮助、材料、讨论或语言协助各自写清。没有相应资料就不补。不要擅自确定作者资格或代表资助方表态。
+### 致谢的四类信息
 
-> *We thank [name] for checking the archive inventory. This work was supported by [funder] under grant [identifier].*
+- 材料与设施 · *[Institution] provided [material].* 或 *[Resource] was made available by [provider].*
+- 集体资助 · *This work was supported by [funder] under grant [number].* 在期刊要求的独立 Funding 段落中可单列。
+- 个人资助 · *[Initials] acknowledges support from [funder] (grant [number]).* 两位作者共同致谢用 *acknowledge*。
+- 技术、数据、讨论和阅读 · *We thank [A] for technical advice, [B] for sharing [data], and [C] for comments on the manuscript.*
 
-**操作**　有明确信息时替换方括号。没给姓名或编号时将待确认内容单列，避免让作者误把占位值当真实声明。匿名稿按目标模板处理可识别信息。
+同一动作下并列贡献，保持 *for + noun / -ing* 平行。名单复杂时按贡献拆句，避免错配。不能把资料提供者写成资助方。
+正式致谢可用 *We are grateful to [name] for [contribution].* 较郑重可用 *We wish to express our gratitude to …* 或 *We appreciate [specific help].*
+仅在关系与语境适合时用 *immensely grateful*。不用溢美之词替代实际贡献。双匿名材料按目标要求另置可识别信息。
 
-## U8-L1　礼貌与准确
+## 2 · 礼貌、责任与时态
 
-**言语意图与句式**　先识别言语意图，再选一句简洁得体的英文。称呼未知时用 *Dear Editor,*，姓名和职称已核实时按来信称呼。结尾签署真实通讯作者。不要反复致谢掩盖未答问题。
+指出不清之处时聚焦具体表述。认可对方关注的问题并不意味着同意其判断。不同意时清楚陈述立场和理由。
+- × *You misunderstood our method.* → ✓ *We may not have described the sampling procedure clearly. We selected [X] by [method].*
+- × *You are wrong about Figure 2.* → ✓ *Figure 2 reports [X], whereas the comment concerns [Y].*
+- × *We totally agree with everything.* → ✓ *We agree that the time window requires clarification.*
+- × *We did what you asked.* → ✓ *We have added [specific detail] to [location].* 仅适用于已经完成。
+- × *We cannot do that.* → ✓ *The requested comparison requires [data], which were not collected.* 理由须属实。
+- × *We beg you to accept our excellent paper.* → ✓ *Thank you for considering our manuscript.*
 
-| 意图 | 写法 | 检查 |
-|---|---|---|
-| 确认收到 | Thank you for identifying this ambiguity. | 承认问题不等于同意全部建议 |
-| 已改 | We have clarified the time window in the Methods section. | 只有确认已完成时使用完成时 |
-| 待处理 | We are checking the subgroup counts. | 与实际进度相符 |
-| 请求澄清 | Could you clarify which version of the table you mean? | 明确所需信息 |
-| 不同意 | We understand the concern. We retained X because… | 给出证据或理由，无需贬低对方 |
-| 附件或道歉 | We apologize for the labeling error. | 确有错误才致歉，确有附件才称附上 |
+原研究过程常用过去时。新近修改用现在完成时。现有文本写 *The revised paragraph now states …*。待办事项只按提供的实际进度陈述。
+*We plan to …* 需要已确定的计划。*We will …* 是承诺。作者尚在考虑时不要替作者承诺或虚构完成状态。
 
-## U8-W1　首次投稿信
+## 3 · 句式和文书模板
 
-**结构**　称呼 → 稿名、稿件类型及目标刊 → 问题与主要贡献 → 对该刊读者的意义 → 确认过的必要声明 → 署名。若没有期刊范围，避免凭刊名编造契合点。不要整段复制摘要。作者同意、独家投稿、原创性、伦理、利益冲突、推荐或回避审稿人都不能默认为真。
+### 九种通信行为，每类两种写法
 
-> Dear Editor,  
-> Please consider “[title]” for publication in [journal]. We examined [question] using [evidence]. We found [bounded finding]. This result may help readers interested in [specific application] assess [decision].  
-> Thank you for considering the manuscript.  
-> Sincerely,  
-> [corresponding author]
+| 用途 | 简明 | 另一种选择 |
+| --- | --- | --- |
+| Salutation | *Dear Editor,* | *Dear Dr. [Surname],* |
+| Closing | *Sincerely,* | *Kind regards,* |
+| Signature | *[Full name], Corresponding Author* | *[Full name], on behalf of the authors* |
+| Context | *Thank you for your comments on [topic].* | *We are writing regarding manuscript [ID].* |
+| Pre-closing | *Thank you for your consideration.* | *We look forward to hearing from you.* |
+| Enclosure | *The revised manuscript is attached.* | *We have included [file] with this submission.* |
+| Confirmation | *We agree that [point].* | *We have revised [passage] as suggested.* |
+| Request | *Could you clarify [point]?* | *We would appreciate your guidance on [issue].* |
+| Apology | *We apologize for the labeling error.* | *We regret the omission of [item].* |
 
-若材料不足，给可用部分和短缺口清单。正式净稿去掉未核实的句子。缺必要声明时标明尚不宜直接发送。
+对方身份未知用 *Dear Editor,*。只有确有代署授权、附件、错误或遗漏时才使用相应表达。不要照抄来信或范例里的私人信息。
 
-## U8-W2　编辑决定与逐条回复
+### 首次投稿信
 
-**处理规程**　先提取决定、编号、期限、修订标识、应交文件及特殊要求。区分初审、返修、拒稿和正式接收。大修并不保证录用。保留原编号，复合意见拆成子项，每一项均需去向。
+从下列五段选取适用内容，按期刊要求调整。方括号表示尚需替换的字段。缺少正式声明就省略，必填但未知时保留明确的确认占位。
+只有作者确认过的事项才从声明句库填入。读者契合度须来自文章主题和期刊范围。
 
-1. 向编辑简述本次处理范围。若还有待办，标成内部草稿。
-2. 每条写清 **Comment / Response / Change and location**。准确摘述意见，不改动审稿人的意思。已有稿件差异时引用简短改句和实际位置。
-3. 已改写明完成内容。拟改说明已确认的动作与状态。只获知“正在处理”时写 *The analysis is in progress.* 不自行承诺会报告、补交或在何时完成。尚待作者决定的下一步写在稿外，不能用 *we will* 替作者决定。未采纳则给出理由、证据或替代处理。没有页行号时用已知节名或注明位置待确认，不能发明位置。
-4. 回查所有编号与修订状态，另列尚未完成的分析、附件或声明。投稿信和回复信分开输出。只生成文本，不实际操作邮箱、链接或投稿系统。
+> Dear Editor,
+>
+> Please consider our [article type], “[Title],” for publication in [Journal]. We [specific action] and found that [principal finding].
+>
+> [Specific obstacle] limits [activity or understanding]. By [approach], this study [advance]. This finding is relevant to readers of [Journal] who [specific interest].
+>
+> [Insert confirmed declarations required by the journal.]
+>
+> [If requested, give each proposed reviewer’s verified name, affiliation, contact details and relevant expertise.]
+>
+> Thank you for considering our manuscript. Please direct correspondence to [name] at [email].
+>
+> Sincerely,<br>
+> [Corresponding author]<br>
+> [Department and institution]<br>
+> [Postal address, if required]
+
+将 *[article type]* 替换为 *research article* 或其他实际稿件类型。删除不适用的可选段。前两段避免重复整篇摘要。缺少期刊名时保留 *[Journal]*。
+可按具体情形将首句写成 *We submit our manuscript, “[Title],” for consideration in [Journal].*
+
+### 逐项确认后选用的声明
+
+- 原创 · *The work reported in this manuscript is original.*
+- 发表状态 · *This manuscript has not been published previously.* 若存在预印本或相关版本，按真实状态和期刊要求披露。
+- 一稿多投 · *The manuscript is not under consideration elsewhere.*
+- 作者同意 · *All authors have approved the manuscript and agreed to its submission to [Journal].*
+- 利益关系 · *The authors declare no competing interests.* 如有利益关系，改用已确认的正式声明。
+- 推荐审稿人 · *We suggest [name] ([institution], [email]) as a potential reviewer because of [expertise].*
+
+### 决定信与逐点回复
+
+1. 识别决定、稿号、期限和具体交付物。大修可能再次送审。是否提交净稿、标记稿或启用 *Track Changes* 以来信为准。
+2. 先概述本轮已完成的重点修改，再保留审稿人和意见编号。复合意见拆分作答。若需原文照录，保留原话。
+3. 每点先回应实质问题，再说明动作和位置。给出可核实的章节、段落或页行号。若无修订，说明理由和必要的替代处理。
+4. 对未完成项只写真实进展。作者内部提醒不要混入对外回复。信件和操作说明只作写作材料。
+
+**Comment 2** · *Please specify the follow-up period.*
+
+**Response** · *Thank you for noting this omission. Follow-up lasted 12 weeks.*
+
+**Change and location** · *We have added the sentence “Participants were followed for 12 weeks” to the second paragraph of the Methods section.*
+
+以上示例假定修改已完成。若只确认正在复核，写 *We are verifying the follow-up period against the study records.*
+部分同意 · *We agree that [issue] warrants clarification. However, [requested action] would [specific problem]. We have instead [completed alternative].*
+保留原处理 · *We respectfully disagree with [interpretation] because [reason]. We have retained [choice].* 直接回答，不虚构折中方案。
+
+## 4 · 交稿前默读
+
+- 每句礼貌用语之后是否有实际信息？能否删去重复感谢、夸赞和过度道歉？
+- 已改、在改、拟改、未采纳的时态是否清楚？修订位置与稿件是否吻合？
+- 姓名、资助、署名、利益关系、附件和通讯方式是否来自作者？正式净稿有无遗留可选说明？

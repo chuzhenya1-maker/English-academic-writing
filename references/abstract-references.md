@@ -1,63 +1,121 @@
-# U7　Abstract & Documentation
+# U7 · Abstracts, keywords and documentation
 
-## 先辨认句子功能
+## 1 · 从全文提取五类信息
 
-**核心原则**　判断读者与学科。用一句话说清研究对象、要回答的问题和最关键的发现。给原摘要每句标上功能，同一句可兼有材料与方法、发现与解释等作用。区分摘要中的方法名称与研究对象。检查关键词能否把读者引向本研究。不要把单一语篇结构机械套用于所有学科的摘要。
+先看目标期刊要求。结构化摘要沿用指定栏名和顺序。非结构化摘要把相关句子连成一个段落。下列功能可合并。
+- Background · 用具体未知、方法局限或研究需要说明动机。避免 *With the rapid development of society …*。
+- Objective · 明确对象、问题和比较。*We examined whether [relationship].*
+- Methods · 交代设计、分析单位、材料、核心方法及必要条件。
+- Results · 优先写回答目的的发现和关键比较，保留指标、方向和数值。
+- Conclusion and implications · 给出有范围的回答。意义紧随发现，不添加未经研究的机制或应用承诺。
 
-## U7-L1　动词、句式、时态
+模板只有 Objective、Methods、Results、Conclusion 时，若允许且有依据，可在目的句中融入动机。不要擅自增栏。
+综述用问题、范围、综合方式、共识与争论、结论组织。理论文可写问题、前提、推导和含义。开题摘要只写计划与预期贡献。
+材料缺少结果时，不把预期写成发现。能形成独立段落时先写已有部分。若必须提供完整实证摘要，只问需要补充的核心发现。
 
-**信息功能与时态选择**　按信息功能选动词和时态。先看任务模板，也允许在同一摘要内切换时态。
+### 八步成稿
 
-| 句子功能 | 通常写法 | 原创片段 |
-|---|---|---|
-| 当前背景 | 一般现在时 | Routine counts omit repeat visits. |
-| 研究目的与焦点 | 论文功能用现在时，已做工作用过去时 | This study examines… / We assessed whether… |
-| 研究过程 | 过去时，强调延续至今的工作可用现在完成时 | We compiled… / We have developed… |
-| 方法、对象 | 完成的处理多用过去时，可主动或被动 | We compared… / Records were grouped by… |
-| 结果 | 通常用过去时，体裁要求时可用现在时 | Median travel time fell by… |
-| 结论或启示 | 现在时，根据证据决定限定语 | The estimates suggest… |
+1. 确定词限、体例、栏目、关键词和读者。
+2. 从引言和结论中提取具体目的及答案。
+3. 从方法中挑出识别研究对象、资料与方法的关键词组。
+4. 从结果和讨论中找主要发现、对照及支撑数字。
+5. 按逻辑组句，选择时态与衔接。检查第一句能否独立传达问题。
+6. 先删重复背景、空动词和多余引导。精简程序细节时，保留影响结论解释的设计信息，如随机分配单位、分析分组和独立测试范围。
+7. 从未读过原稿的读者视角复读，解释必要缩写和指代。不要声称已有同事审阅。
+8. 按栏目和字数复核，优先保留核心结果、适用条件和原始含义。
 
-**编辑检查**　选动词前核对语义。*estimated* 不是直接测量，*predicted* 不是观察结果。时态不一致时先看句子功能，保留期刊要求的写法。
+## 2 · 动词时态与紧缩
 
-## U7-W1　写前准备
+| 信息 | 常用时态 | 示例 |
+| --- | --- | --- |
+| 现存背景 | 一般现在时 | *Existing surveys omit short trips.* |
+| 研究活动 | 已完成研究用过去时，延续至今用现在完成时，介绍文章可用现在时 | *We examined … / Studies have examined … / This article examines …* |
+| 方法 | 过去时主动或被动，通用算法可用现在时 | *We compared two designs. Each record was coded twice.* |
+| 结果 | 观察常用过去时，具体体例可用现在时 | *The median fell by [value].* |
+| 结论 | 常用现在时，必要时配合情态 | *These findings suggest that [X] may depend on [Y].* |
 
-**准备流程**　先记标题格式、字数、栏目和关键词要求。在引言找目的，在方法找对象和关键技术词，在结果或讨论找最重要的发现，在结论找回答及适用边界。逐项记来源。起草后删去空洞开头、过程琐事和重复解释，以未读过全文的读者视角检查缩写和指代，最后回看目标要求。避免虚构已请同行审读等声明。
+压缩时先判断一句话的功能。保留重要术语的重复，删除无信息的自我介绍。
+子集有明确门槛时，压缩后仍要让读者知道门槛限定谁。*Of the 80 sites where demand rose by at least 5%, 12 extended their opening hours.* 后文可用 *sites meeting this threshold* 指称这 80 个站点。若前句有多个数字，直接点明所指组别。
+- × *The purpose of the present paper is to provide an investigation of X.* → ✓ *We investigated X.*
+- × *It was found from the results that X was lower.* → ✓ *X was lower.* 比较基准随原稿保留。
+- × *Due to the fact that …* → ✓ *Because …*。若原句只说明伴随关系，改用 *with* 或并列。
+- × *A total of 40 stations were included in our analysis.* → ✓ *We analyzed data from 40 stations.*
+- *We included 40 stations. We compared waiting times at these stations.* → *We compared waiting times at 40 stations.*
+- 缩短仍要区分自报与实测、起点与终点、观察与预测。不能把最大值写成平均表现。
 
-## U7-W2　列出摘要要素
+## 3 · 按句子功能选词造句
 
-**五类核心要素**　以背景、目的、方法、结果、结论检查信息。将五类信息映射到指定的栏目或一个自然段。背景和目的可共用一句，结果和启示可紧邻。结构化模板要求四栏时不要自行增加第五栏。若有背景证据而四栏模板未单列 Background，且模板未禁止背景，先在 Objective 中用一个短语或短句交代具体动机，再写研究目标。交付前反查五类信息分别落在哪句话。
+### 七类动词
 
-**提取边界**　分别核对研究动机、对象与基线、干预与比较条件、测量工具与统计结果表。主观态度问卷不能代替客观实测表现，基线数据不能代替终点结果，不能以个别最高值代表组平均水平。
+这些是写句子时可选的动作。目的可以解释研究为何开展，焦点强调具体考察的内容。过程说明步骤，方法说明如何取得结果。
+同一个词可在不同位置承担不同作用。*This article summarizes …* 用第三人称单数。*Results show …* 用复数。
 
-| 核对 | 发现问题时怎样改 |
-|---|---|
-| 背景是否明确提出具体问题 | 压缩宏观背景，减少空泛的“近年来” |
-| 目的是否可由所列方法回答 | 直接写比较对象或所考察的关系 |
-| 方法是否能解释数字从何而来 | 保留必要的设计、范围、样本和指标 |
-| 结果是否含方向、比较基准和关键量 | 从原文或表中核实，缺失则单列待核项 |
-| 结论是否回答目的且与结果强度一致 | 缩小外推，去掉未检验的机制或承诺 |
+| 功能 | 动词原形 |
+| --- | --- |
+| 背景 | originate, provide, summarize, review |
+| 目的 | develop, explain, address, aim, attempt |
+| 焦点 | present, discover, include, study |
+| 过程 | examine, conduct, analyze, discuss, consider, investigate |
+| 方法 | observe, collect, estimate, calculate, measure |
+| 结果 | show, present, indicate, demonstrate, illustrate, imply |
+| 结论 | summarize, introduce, conclude |
 
-**编辑检查**　开题计划只写目的、拟用方法与预期贡献。完成稿缺少结果时，交可确认的摘要片段并标明不完整，不虚构结果或自行改称计划。综述、理论性论文按实际论证替换不适用的实验要素。
+### 二十一种起句与组合
 
-## U7-W3　成稿与关键词
+1. 背景来源 · *[Theory] originates in [field].*
+2. 理论基础 · *[Framework] draws on [prior work].*
+3. 发展框架 · *This study develops a framework for [task].*
+4. 回应问题 · *This article addresses [gap] by [approach].*
+5. 聚焦对象 · *We present [resource] for [purpose].*
+6. 具体问题 · *We examined whether [factor] predicts [outcome].*
+7. 连续步骤 · *We first examined [A] and then tested [B].*
+8. 前后关系 · *After analyzing [data], we compared [estimates].*
+9. 设计依据 · *[Constraint] guided the design of [instrument].*
+10. 直接测量 · *We measured [property] under [conditions].*
+11. 数据收集 · *[Instrument] recorded [quantity] at [intervals].*
+12. 观察发现 · *We observed [pattern] in [setting].*
+13. 实验对照 · *[A] outperformed [B] on [metric] by [difference].*
+14. 方法潜力 · *[Approach] shows promise for [application] under [conditions].*
+15. 结果解释 · *The results indicate that [relationship].*
+16. 可能含义 · *This pattern may reflect [explanation].*
+17. 研究意义 · *[Finding] clarifies how [process] varies across [contexts].*
+18. 实际用途 · *These estimates can inform [decision].*
+19. 总结贡献 · *The analysis identifies [contribution].*
+20. 推导结果 · *Under [assumption], [X] leads to [Y].* 仅用于有依据的推导。
+21. 有限结论 · *We conclude that [answer] within [scope].*
 
-**实践**　按原稿提取研究对象、核心概念、方法和情境的可检索术语，去掉空泛上位词、同义重复与正文不支持的扩展。核对数量、分隔符及大小写。字数上限明确时实际计数，注明是否计入栏名，关键词另列。未说明口径时保守留余量。
+社科案例可用 *Following the adoption of [policy], [observed change] …* 表达时序。工科案例可用 *Under [load], [material] exhibited [response].* 只有跨条件证据才能说明可推广性。
 
-**计数**　遇到字数上限或需要报告词数，按用户口径实际计算。无特定口径时，可把英文摘要主体及栏名传给 [计数工具](../scripts/count_words.py)，执行 `python scripts/count_words.py abstract.txt`（从技能目录运行，也支持 UTF-8 标准输入）。工具排除另起一行的 Keywords 标题栏及后文，连字符或短破折号（`–`）连接词、数字小数、所有格各算一个词，独立符号不计。只输入摘要，排除说明与总标题。修改后重新计数，不能执行时勿猜精确词数。
+### 短例与计词
 
-**原创短例**　假设材料为 40 个车站、两类日期的记录和相应中位数。
+> We analyzed arrival records from 40 stations to compare weekday and weekend waiting times. At these stations, median waiting time was 6 minutes on weekdays and 9 minutes on weekends.
 
-> We compared weekday and weekend waiting times at 40 stations using arrival records. Median waiting time was 6 minutes on weekdays and 9 minutes on weekends. This difference describes service at the stations studied.  
-> Keywords — public transport, waiting time, arrival records, weekend service
+**Keywords:** public transport, waiting time, arrival records, weekend service
 
-若目标要求单列背景，先找真实动机，不能由上述数字推断研究政策目的。
+从研究对象、主要概念、方法和场景中选可检索词。数量、大小写、分隔符遵从期刊。需要分号时按模板排版。
+从技能根目录运行 `python scripts/count_words.py abstract.txt` 或将 UTF-8 文本送入[计词脚本](../scripts/count_words.py)的标准输入。硬词限要对最后一版复算。
+默认输入正文和栏名，去掉题名、说明与关键词。脚本可排除文末单列的 *Keywords:* 等标签。歧义时仅传正文。短例正文为 30 词。
+连字符词、短破折号连接的范围、小数和所有格各计一词，长破折号分词。指定规则优先。若无法运行，不声称精确复算。只给正文时不显示词数。
 
-## U7-W4　引用与文献表
+### 引用与著录
 
-**核心原则**　直接引用和转述均需归属。按引用内容选择相关、可靠且适时的文献，保留必要的奠基性来源。常见著录可分为编号体（如 IEEE）与作者-年份/页码体（如 APA/MLA）。通用著录体例仅作分类参考，定稿须对照目标期刊现行投稿指南，不能仅凭通用格式声称符合某刊现行版本。
+承认借用、交代依据、方便读者定位。选文献看可信度、时效和与具体论点的关系。保留相关的奠基性研究，目标期刊文献也应与论点直接相关。
+以下为字段顺序示例。以指定版本和期刊样式为准。保留原有引用键、作者顺序及特殊字符，不补猜出版项或 DOI。
 
-**编辑检查**
+| 类型 | 结构示例 |
+| --- | --- |
+| IEEE 文内 | *The method was introduced in [1].* 同一来源沿用编号。 |
+| IEEE 期刊 | [1] A. Author, “Article title,” *Abbrev. Journal Title*, vol. [V], no. [N], pp. [X]–[Y], [Month] [Year]. |
+| IEEE 图书 | [2] A. Author, *Book Title*, [edition]. [City]: [Publisher], [Year]. |
+| IEEE 章节 | [3] A. Author, “Chapter title,” in *Book Title*, [Editor], Ed. [City]: [Publisher], [Year], pp. [X]–[Y]. |
+| MLA 文内 | *(Surname 24)*。作者已在正文出现时可只标页码。 |
+| MLA 图书 | Surname, Given Name. *Book Title*. Publisher, Year. |
+| MLA 期刊 | Surname, Given Name. “Article Title.” *Journal Title*, vol. [V], no. [N], [Year], pp. [X]–[Y]. |
 
-1. 收集正文、图注、表注、附录中的引用标记。保留既有编号、作者年份后缀、BibTeX 键和作者顺序。逐一匹配条目，另列有引无目、有目无引、重复和同名冲突。只拿到节选时写“所给节选中未见”。
-2. 编号类期刊条目按目标模板检查编号、作者缩写及姓、文章名、刊名、卷期、页码或文章号和年份。作者体条目检查姓名顺序、题名、来源、版本、卷期、年份和页码。书籍或书章另核编辑、出版社和章页。只转换已知字段，不猜 DOI。
-3. 编号重排需覆盖全稿。资料不全时保留原标记，给出对照建议。外部真实性核验证据不足时只说明内部匹配情况，不声称已查证。拒绝通过凑引文数量替代内容相关性。
+若指定旧式 MLA，按其要求保留出版地及 *Print* 等媒介信息。用文章号的期刊不可自行添加页码范围。
+
+## 4 · 交稿前默读
+
+- 是否一读就知道研究对象、问题、发现与含义？每个结果都能回到所给材料吗？
+- 栏名、缩略语、关键词和限定词在压缩后是否仍准确？最终词数是否符合指定口径？
+- 整理引文时按文内到文末、文末到文内两个方向核对。内部匹配不代表外部来源已查证。

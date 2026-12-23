@@ -1,4 +1,6 @@
 interface:
   display_name: "English-academic-writing"
-  short_description: "基于严格证据边界起草、重组、润色和核查英文学术论文章节与投稿返修文书"
-  default_prompt: "请用 $english-academic-writing 根据所附材料写一版英文摘要，并单列还需要核对的信息。"
+  short_description: "将中文研究材料或英文论文草稿写成正式、准确、自然、符合学科规范的学术英语"
+  default_prompt: "请用 $english-academic-writing 将这段材料写成正式、准确、自然、符合学科规范的学术英语，保留原意和必要限定，直接给出英文净稿。"
+policy:
+  allow_implicit_invocation: true

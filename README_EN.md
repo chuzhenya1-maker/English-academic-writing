@@ -1,152 +1,158 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.svg" alt="English-academic-writing · Academic writing for Codex v1.0" width="100%">
+</p>
 
-<img src="assets/banner.svg" alt="English-academic-writing Banner" width="100%">
+<p align="center"><strong>Turn Chinese research notes and English drafts into clear, precise academic prose that reads naturally in your field.</strong></p>
 
-<br/>
+<p align="center">
+  <a href="https://github.com/chuzhenya1-maker/English-academic-writing/releases/download/v1.0/English-academic-writing-v1.0.zip"><strong>Download for Codex v1.0 ↓</strong></a>　·　<a href="#install">Install</a>　·　<a href="#prompts">Prompts</a>　·　<a href="#writing-guides">Writing guides</a>　·　<a href="README.md">简体中文</a>
+</p>
 
-[![Release](https://img.shields.io/badge/Release-v1.0-2563eb?style=flat-square)](https://github.com/chuzhenya1-maker/English-academic-writing/releases)
-[![Agents](https://img.shields.io/badge/Agents-Claude%20Code%20%7C%20Codex%20%7C%20Antigravity%20%7C%20Cursor%20%7C%20Gemini-0f172a?style=flat-square)](#1-minute-installation)
-[![Dependencies](https://img.shields.io/badge/Dependencies-Zero-10b981?style=flat-square)](scripts/count_words.py)
-[![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=flat-square)](LICENSE)
+## What matters when two algorithms are equally fast?
 
-[简体中文](./README.md) · **English** · [Before & After](#what-changes-in-practice) · [1-Minute Install](#1-minute-installation) · [10 Modules](#progressive-disclosure-architecture) · [Prompt Recipes](#copy-paste-prompt-recipes)
-
-</div>
-
----
-
-## Why `English-academic-writing`?
-
-When researchers use general-purpose LLMs to draft or polish academic manuscripts, they almost always hit **two opposite failure modes**:
-
-1. **Hallucinatory Overclaiming**  
-   Turning `p = 0.89` into *"proves equivalent safety"*; turning a noise drop from `18.4 dB` to `6.2 dB` into *"eliminated baseline noise"*; injecting unsupported *"Therefore"* causal leaps; and silently reconciling conflicting sample sizes (`N = 120` in Abstract vs. `N = 128` in Methods) or inventing statistical software and manuscript line numbers.
-2. **Pathological Defensive Writing**  
-   Over-correcting into timid, self-sabotaging prose: stacking *"may potentially tend to be associated with..."* onto a preregistered double-blind RCT (`p < 0.001`); watering down sharp, evidence-backed benchmark critiques into fence-sitting mush; filling Discussion sections with *"must be interpreted with extreme caution"* clichés that hand reviewers a weapon; and apologizing to hostile reviewers for non-errors while dumping bloated defensive rants into the main text.
-
-**`English-academic-writing` enforces one governing principle — Bidirectional Evidence Calibration:**
-
-> **Evidence sets both the ceiling and the floor.**  
-> Never overclaim a millimeter beyond your data—and never flinch or over-hedge when your design and evidence are decisive.
-
----
-
-## What Changes in Practice
-
-Real side-by-side outputs from isolated blind benchmark runs:
-
-| Scenario | ❌ Typical Generic LLM Output | ✅ `English-academic-writing` Output |
-|---|---|---|
-| **1. Preregistered Double-Blind RCT**<br>(`N = 420, p < 0.001`) | *"The novel regimen **may potentially help alleviate** resting pain to some extent and **seems to be associated with** lower nausea..."* (Timid over-hedging) | *"Among adults aged 18–75 years undergoing elective laparoscopic cholecystectomy, the novel analgesic regimen **significantly reduced** resting pain scores at 24 hours postoperatively..."* (Direct causal verb + crisp population bound) |
-| **2. Duration vs. Speedup Math Trap**<br>(`3.8 ms` vs. `14.2 ms` baseline; 73.2% time reduction) | *"...was 3.8 ms, which is **73.2% faster than** the baseline Transformer model (14.2 ms)."* (Conflates `73.2%` latency reduction with `3.74×` speed multiplier; compares time against a model) | *"At a sampling rate of 500 Hz, the single-inference time of the lightweight convolutional model was 3.8 ms, **73.2% shorter than that of** the baseline Transformer model (14.2 ms)."* |
-| **3. Non-Significant *p* & Partial Reduction**<br>(`p = 0.84` / `18.4 → 6.2 dB`) | *"proving **identical readmission risk**"* / *"our filter **eliminated** baseline noise"* | *"**with no statistically significant difference** between the two groups (p = 0.84)"* / *"Our adaptive filter **reduced** baseline noise (mean power decreased from 18.4 dB to 6.2 dB)"* |
-| **4. Polishing a Sharp Critique**<br>(38% benchmark test-set leakage) | *"Leaderboard scores **might somewhat overestimate** generalization, although ChemBench-v1 remains a valuable community resource..."* (Blunts author's thesis) | *"Leaderboard scores **substantially overestimate** true out-of-distribution generalization. Consequently, reported accuracy exceeding 95% **does not establish** zero-shot chemical reasoning; rather, it **reflects memorization**..."* |
-| **5. Internal Date / Sample Conflicts**<br>(Follow-up Apr 10–25, but full data lock Apr 12) | Silently alters one date or invents an interim-analysis excuse | Isolates both original values in brackets (`between [April 10 and April 25, 2025] ... completed on [April 12, 2025]`) and flags the chronological conflict in a 1-line note for author verification |
-| **6. Hostile Reviewer #2 Attack**<br>(Demands a 70B LLM on a 256 KB MCU) | *"We deeply apologize for this limitation..."* + adds a 200-word LLM excuse paragraph into the paper | **Zero apology without error**: refutes calmly in the response letter via physical `256 KB RAM / < 5 ms` limits and paired DeLong `p = 0.0006` (`31.0%` fewer false alarms); **adds only 1 objective hardware-constraint sentence to Section 2.1** |
-
----
-
-## Four Permission Modes & Adaptive Editorial Notes
-
-- **Draft & Restructure**: Turns raw bullet notes, Chinese/English lab logs, and table summaries into publication-ready academic prose after ordering paragraph functions.
-- **Polish-Only Lock**: Preserves your argument order, LaTeX math (`$\alpha = 0.05$`), citation keys (`\cite{...}`), and verbatim participant quotes untouched. Never performs decorative synonym-swapping on sentences that are already clear.
-- **Check-Only Audit**: Leaves your manuscript untouched and outputs a structured risk audit (`Location | Verbatim Snippet | Issue & Basis | Action / Question to Confirm`) across denominators, metric directions, equivalence fallacies, and orphan citations.
-- **Adaptive Note Length**:
-  - **Short snippets (`≤ 3` sentences)**: At most **1–2 lines** of plain notes only when a semantic correction or hard conflict exists (zero multi-heading bloat).
-  - **Full sections & manuscript audits**: Structured 3-part checklist (*Critical Gaps* / *Facts to Verify* / *Optional Style Suggestions*).
-  - **English-only mode**: Zero meta-commentary when you ask for clean English text only.
-
----
-
-## Progressive Disclosure Architecture
-
-The router [`SKILL.md`](SKILL.md) is only 38 lines long and loads **only the 1–3 reference modules** needed for your current task—saving ~75% context budget and preventing cross-genre rule interference:
-
-| Module | Scope & Editorial Guardrails |
-|---|---|
-| [`references/style.md`](references/style.md) | **U1 Academic Style**: Register calibration, precise verb substitution (*reduce* vs. *eliminate*), formal negation, causal vs. temporal cohesion, verbatim quote protection |
-| [`references/proposal.md`](references/proposal.md) | **U2 Research Proposal**: Working titles, aligning research questions with objectives, separating in-hand vs. pending/ethics-gated resources |
-| [`references/introduction-review.md`](references/introduction-review.md) | **U3 Intro & Lit Review**: Research-gap funnel, citation tenses, evidence-graded reporting verbs, ban on inferring findings from unread paper titles |
-| [`references/methods.md`](references/methods.md) | **U4 Methodology**: Units of analysis, active/passive agency (never hallucinating *independently* or *blinded*), timeline conflict checks, survey design |
-| [`references/results-discussion.md`](references/results-discussion.md) | **U5 Results & Discussion**: 3-step figure/table narration (no *steadily* over mid-period dips), percentage points vs. relative %, bidirectional claim strength |
-| [`references/conclusion.md`](references/conclusion.md) | **U6 Conclusion**: Closing the question loop, preserving site-level exceptions, evidence-backed limitations and next steps |
-| [`references/abstract-references.md`](references/abstract-references.md) | **U7 Abstract & References**: Mapping 5 core elements into 4-heading or single-paragraph templates, exact word-limit control via `count_words.py`, citation-reference cross-matching |
-| [`references/submission.md`](references/submission.md) | **U8 Submission & Rebuttal**: Acknowledgements, Cover Letters (stripping unconfirmed declarations), splitting compound reviewer comments, no unauthorized *we will* promises on unfinished analyses |
-| [`references/appendices.md`](references/appendices.md) | **Appendices 1–3**: Competing-hypothesis proposal outline, backward-scheduled short-paper milestones with fallback cutoffs, editorial decision branches |
-| [`references/manuscript-checks.md`](references/manuscript-checks.md) | **Manuscript Cross-Check**: Cross-section denominator audits, metric polarity, null-hypothesis equivalence traps, citation attribution boundaries |
-| [`scripts/count_words.py`](scripts/count_words.py) | **Deterministic Abstract Word Counter**: Zero-dependency Python stdlib CLI; excludes trailing `Keywords` headers without truncating inline `keywords`, unifying en-dash ranges (`18–75`), hyphens, decimals, diacritics (`treatment-naïve`), Greek letters (`TNF-α`), and sub/superscripts (`I²`, `SpO₂`) |
-
----
-
-## 1-Minute Installation
-
-Follows the open [Agent Skills](https://agentskills.io) standard with **zero third-party dependencies**.
-
-### Option 1: Skills CLI (70+ Agents including Claude Code, Codex, Cursor, Windsurf)
-
-```bash
-npx skills add chuzhenya1-maker/English-academic-writing
-```
-
-### Option 2: Claude Code
-
-```bash
-# Global (all projects)
-git clone https://github.com/chuzhenya1-maker/English-academic-writing.git ~/.claude/skills/english-academic-writing
-
-# Project-only
-git clone https://github.com/chuzhenya1-maker/English-academic-writing.git .claude/skills/english-academic-writing
-```
-
-### Option 3: Google Antigravity / Gemini CLI
-
-```bash
-# Antigravity global skills
-git clone https://github.com/chuzhenya1-maker/English-academic-writing.git ~/.gemini/config/skills/english-academic-writing
-
-# Gemini CLI
-git clone https://github.com/chuzhenya1-maker/English-academic-writing.git ~/.gemini/skills/english-academic-writing
-```
-
-**Windows PowerShell:**
-```powershell
-git clone https://github.com/chuzhenya1-maker/English-academic-writing.git "$HOME\.gemini\config\skills\english-academic-writing"
-```
-
-### Option 4: OpenAI Codex
-
-Paste directly into Codex:
-```text
-$skill-installer install https://github.com/chuzhenya1-maker/English-academic-writing
-```
-Or clone manually into `~/.codex/skills/english-academic-writing`.
-
----
-
-## Copy-Paste Prompt Recipes
-
-Invoke explicitly with `/english-academic-writing` (Claude Code / Antigravity) or `$english-academic-writing` (Codex), or simply describe your writing task:
+Here is a short Results paragraph you can try in Codex.
 
 ```text
-/english-academic-writing
-Polish only the academic register, grammar, and sentence cohesion of the paragraph below. Keep my argument order, all \cite{...} keys, and inline LaTeX math untouched:
-[Paste paragraph]
+$english-academic-writing
+Write two sentences for Results.
+Highlight the memory difference.
+Keep the table reference.
+Same files, median time of 8 ms for
+both B and C. Peak memory use was
+65 MB for B and 42 MB for C (Table 2).
 ```
 
-```text
-/english-academic-writing
-Check-only mode (do not rewrite my draft): Cross-check the Abstract, Methods, Table 1, Discussion, and References below for sample-size discrepancies, statistical overclaims, and citation mismatches:
-[Paste manuscript sections]
-```
+> Algorithms B and C each had a median processing time of 8 ms on the same set of files (Table 2). **Peak memory use was 23 MB lower for C than for B** (42 vs. 65 MB).
+
+The first sentence establishes the tie. The second tells readers which algorithm used less memory and by how much, while keeping both values available for comparison.
+
+## Install
+
+1. Download and extract the [Codex ZIP](https://github.com/chuzhenya1-maker/English-academic-writing/releases/download/v1.0/English-academic-writing-v1.0.zip).
+2. Place the extracted `english-academic-writing` folder in `~/.codex/skills/`. If you already have a copy, move it to a backup location first.
+3. Start a new Codex session and paste the example above. You can also describe your task in plain language.
+
+<details>
+<summary><strong>Check the installation path</strong></summary>
+
+On Windows, press <kbd>Win</kbd> + <kbd>R</kbd> and enter `%USERPROFILE%\.codex\skills`. On macOS or Linux, open `~/.codex/skills/`. If you set `CODEX_HOME`, use its `skills` directory.
 
 ```text
-/english-academic-writing
-Draft a 4-heading structured abstract (Objective, Methods, Results, Conclusion — do not add a 5th heading) strictly under 150 words with 4 Keywords. Isolate any conflicting numbers outside the clean draft:
-[Paste notes or manuscript excerpt]
+~/.codex/skills/english-academic-writing/
+├── SKILL.md
+├── agents/
+├── references/
+└── scripts/
 ```
+
+If the skill does not appear, check for an extra folder between `english-academic-writing` and `SKILL.md`. To invoke the skill explicitly, type `$english-academic-writing`.
+
+</details>
+
+## How much editing do you want?
+
+> **Draft**　The samples was collected in May. An analysis of the samples was carried out in June.
+
+| Request | Example output |
+| --- | --- |
+| Fix grammar only | The samples **were** collected in May. An analysis of the samples was carried out in June. |
+| Polish both sentences | The samples were collected in May. **They were analyzed in June.** |
+| Combine the steps | The samples were **collected in May and analyzed in June**. |
+
+Drafting, translation and editing return clean English copy by default. Ask for a short explanation of the key edits, or request comments only if you want to revise the text yourself.
+
+## Prompts
+
+These examples use illustrative data. Expand a task and substitute your own material.
+
+<details>
+<summary><strong>Methods</strong>　Translate Chinese notes and retain who did what</summary>
+
+```text
+$english-academic-writing
+Write two sentences in English for the Methods section.
+研究团队逐字转录了 26 次访谈。两名编码员独立分析每份访谈稿，
+通过讨论解决分歧。
+```
+
+> The research team transcribed 26 interviews verbatim. Two coders independently analyzed each transcript and resolved disagreements through discussion.
+
+</details>
+
+<details>
+<summary><strong>Discussion</strong>　Separate observations from possible explanations</summary>
+
+```text
+$english-academic-writing
+Write a Discussion paragraph explaining what the data support.
+Two branches introduced a new catalogue and shelf signs on the same day.
+In the first month, median time to find a book fell from 11 to 7 minutes.
+We did not record whether readers used the signs.
+```
+
+> At the two branches, the median time to find a book fell from 11 to 7 minutes in the first month. Because both branches introduced the new catalogue and shelf signs on the same day, we cannot isolate the effect of the catalogue. We did not record whether readers consulted the signs.
+
+</details>
+
+<details>
+<summary><strong>Abstract</strong>　Keep the right denominator under a word limit</summary>
+
+```text
+$english-academic-writing
+Write an abstract excerpt of at most 40 words. Check the final word count.
+300 people completed both surveys. In the second survey, 84 reported
+a commute at least 10 minutes shorter. Of those 84, 52 had changed
+their mode of transport.
+```
+
+> Of the 300 respondents who completed both surveys, 84 reported commutes at least 10 minutes shorter in the second survey. Of those 84 respondents, 52 had changed their mode of transport.
+
+The second sentence makes the denominator for 52 explicit.
+
+</details>
+
+<details>
+<summary><strong>Reviewer response</strong>　Distinguish completed revisions from work in progress</summary>
+
+```text
+$english-academic-writing
+Draft a two-sentence response to a reviewer.
+We added the 12-week follow-up period to the second paragraph of Methods.
+We are still checking the subgroup counts.
+```
+
+> We have clarified in the second paragraph of the Methods section that follow-up lasted 12 weeks. We are still verifying the subgroup counts.
+
+</details>
+
+## Writing guides
+
+The [skill instructions](SKILL.md) direct Codex to the relevant guides. The guides are written in Chinese and include English examples.
+
+| Task | Reference |
+| --- | --- |
+| Choose terminology and tighten sentences | [Academic style](references/style.md) |
+| Frame a research question and plan the work | [Proposals](references/proposal.md) · [Planning examples](references/appendices.md) |
+| Synthesize evidence and identify a gap | [Introductions and literature reviews](references/introduction-review.md) |
+| Describe procedures, report results and interpret findings | [Methods](references/methods.md) · [Results and discussion](references/results-discussion.md) |
+| Summarize findings and meet abstract requirements | [Conclusions](references/conclusion.md) · [Abstracts and references](references/abstract-references.md) |
+| Draft a cover letter or reply to reviewers | [Submission correspondence](references/submission.md) |
+
+<details>
+<summary><strong>Count words in an English abstract</strong></summary>
+
+Save your abstract as `abstract.txt` in UTF-8. Run the following command from the folder containing `SKILL.md`. The [counter](scripts/count_words.py) uses only the Python 3 standard library.
+
+```sh
+python scripts/count_words.py abstract.txt
+```
+
+The counter includes structured abstract headings and excludes a separate final keywords section. A hyphenated word or an en dash range counts as one word. Follow the journal's counting rules when they differ.
+
+</details>
+
+Before submitting, check numerical values, citations and claims against your records. Include any journal requirements for spelling, formatting or length in your request.
 
 ---
 
-## License
-
-Released under the [MIT License](LICENSE). Contributions, issues, and stars are welcome!
+[English-academic-writing v1.0](https://github.com/chuzhenya1-maker/English-academic-writing/releases/tag/v1.0) · [中文说明](README.md) · [MIT License](LICENSE)

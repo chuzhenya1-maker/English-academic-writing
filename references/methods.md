@@ -1,52 +1,97 @@
-# U4　Methodology Description
+# U4 · Methods and procedures
 
-## 选择合适的叙述对象
+## 1 · 让读者能还原研究过程
 
-**核心原则**　按学科和模板使用 Methods、Materials and Methods 或 Methodology。先辨研究问题、设计和证据类型，区分数量指标与描述性材料。将研究对象、资料获取、测量工具和统计分析分开报告。表格信息转为说明文字时要能回答资料来自哪里、如何处理、如何判断可靠。参考示例中的具体技术参数不能移用于作者研究。
+先依学科选择 *Methods*, *Materials and Methods*, *Theory and Methods* 或 *Methodology*。讨论方法论依据时才展开理论选择。
+定量研究写清测量与比较，定性研究写清材料获取、解释与分析步骤。混合设计说明两类材料在何处结合。
+从记录中抽取适用的八类信息。材料与过程是骨架。语料、档案或数据集都可以是材料。按研究实际组段，通常无需八个标题。
 
-## U4-L1　主动与被动
+| 要素 | 用于落笔的问题 |
+| --- | --- |
+| Overview | 何种设计回答什么问题？ |
+| Subjects | 调查、观察、测量或分析的单位是什么？ |
+| Location | 哪种场景和时间会影响解读？ |
+| Restrictions | 适用条件、控制与排除标准是什么？ |
+| Sampling | 如何取得和选定对象？ |
+| Materials | 用到哪些资料、仪器、测量工具和版本？ |
+| Procedure | 对象依次经历了哪些处理？ |
+| Statistical treatment | 每个变量如何定义、汇总、比较或建模？ |
 
-**语态准则**　施事未知、不重要或受事是叙述中心时可用被动。转换前核对受事、时态、数、介词和动作执行者。把执行者写出来能说明责任、独立性或判断时优先保留。不要让动作失去主语，避免悬垂修饰。
+**七步排布** · 确定方法 → 界定对象 → 说明样本选择 → 交代工具 → 说明设计与具体流程 → 采集数据 → 分析与解释方法。
+多项研究先写共同流程，再分别说明差异。写解释数据的方法时，仍把实际发现留给结果段。
+**选择理由** · 视材料说明定性或定量取向、样本量与选取、收集安排、问题或测量工具、分析方法与软件。紧跟相关步骤写目的，避免笼统说 *appropriate*。
+*To preserve the order of events, each interview was coded chronologically.* 只有说明过目的才能写成 *to …*，否则直接写过程。
 
-> *The team reviewed each record* → *Each record was reviewed by the team.* 若要对比两名评阅者，写 *Two reviewers assessed the records independently*，前提是人数和独立性已确认。不能从 *reviewed* 自行添加 *independently*。
+## 2 · 语态和句法
 
-## U4-L2　步骤与时间
+当执行者未知或无关、受事是延续的主题、过程比个人行为更重要时，优先用被动。被动句仍需语法主语。
+当谁做判断、谁负责、谁知道分组直接影响理解时，让操作人作主语。已完成的实验常用过去时。通用定义可用现在时。
+同一组相邻步骤尽量保持主语稳定。主题从人切换到所获材料时可自然切换语态。
 
-**核心原则**　将操作按实际次序排列。少量连续步骤直接用动词，转阶段可用 *initially, next, after, finally*。区分 *while* 的并行、*after* 的先后和 *for each* 的重复。复杂流程可先标对象状态变化，再连接相邻动作。时间只确定到同一天时，不推断精确先后。
+### 五类被动结构
 
-## U4-W1　信息要素
+1. 流程 · *The survey was administered at the end of the term.*
+2. 特制材料 · *The housing was fitted with a removable cover.*
+3. 仪器来源 · *The sensors were supplied by [manufacturer] and calibrated against [reference].*
+4. 抽样与招募 · *Participants were recruited from [population] through [channel].*
+5. 数据分析 · *Scores were averaged across trials for each participant.*
 
-**核查框架**　先找材料和过程，再按研究类型核对其余要素。记录已提供、必要但缺失、不适用。下列检查点不必全部成为小标题。
+### 压缩、指代和顺序
 
-| 信息 | 需要确认 |
-|---|---|
-| 概况 | 研究类型、目标、阶段 |
-| 对象 | 人、记录、文本或其他分析单位，数量和分组 |
-| 场所 | 地点、环境、数据来源及时间范围 |
-| 限制条件 | 适用条件、筛选及质量控制 |
-| 抽样 | 来源群体、选取方式、排除情况 |
-| 材料 | 数据、工具、设备或问卷，必要时给版本 |
-| 步骤 | 动作、执行者、时点和输出 |
-| 统计处理 | 计算口径、分析方法和比较单位，定性材料按实际分析策略说明 |
+| 初稿 | 改写 | 技巧 |
+| --- | --- | --- |
+| The records which were collected in May were checked. | The records collected in May were checked. | 被动定语省去关系词和 be。 |
+| We used a tool which was designed to measure X. | We used a tool designed to measure X. | 让主句保留使用动作。 |
+| People put a kind of cover over the opening. | A cover was placed over the opening. | 原文确指盖子时去掉含混词。 |
+| An analysis of the data was carried out by us. | We analyzed the data. | 作者承担动作时可用主动。 |
+| The files were opened and we checked them. | The files were opened and checked. | 两个动作共用受事。 |
+| After reviewing the records, errors were coded. | After reviewing the records, the raters coded the errors. | 仅当材料指明评定者时补主语。 |
 
-## U4-W2　排序
+保留 *may be excluded* 的可能性、*are being recorded* 的进行状态及限定范围。*Sensors that failed* 不能改成 *sensors failed* 作后置定语。
+若重复动作不需要逐项衔接，把先后关系留给动词次序。强调时间约束时才明确标出。
 
-**排序准则**　从研究设计、样本与测量工具到数据获取和分析。若有多个子研究，先交代共有部分，再区分各自样本和过程。对打乱的记录按时间或依赖还原，不让先收集后分析变成两个并行步骤。若筛选时间矛盾，单列询问。
+- 起点 · *Initially*, *First*, *To begin with*, *Before [step]*。
+- 过渡 · *Next*, *Subsequently*, *After [step]*, *Once [condition was met]*。
+- 终点 · *Finally*, *In the final stage*, *At the end of [period]*。
+- 并行、重复、持续 · *while*, *in parallel*, *for each [unit]*, *at [interval] intervals*, *until [criterion]*。
 
-## U4-W3　从记录提取事实
+## 3 · 常用搭配和成段示例
 
-**提取与核查**　收集材料及其准备情况、研究安排、测量与计算、数据分析，并解释关键选择。为每个研究问题找到对应的观察量与处理方式。缺少关键定义、单位或分母时优先提示。未知项不能用默认值、常见软件或常规参数填补。
+| 对象 | 动词及其支配关系 |
+| --- | --- |
+| Subjects / Participants | choose X for Y, include X in Y, recruit from, select by, volunteer for, participate in, assign to |
+| Materials | be composed of, be located in, be installed at, be equipped with, obtain from, supply with |
+| Procedure | conduct an interview, implement a protocol, administer a questionnaire, perform a task |
+| Data analysis | determine the threshold, score responses, conduct a test, use a model, perform an analysis, calculate the mean |
 
-## U4-W4　写成段落
+### 可选组合
 
-**核心原则**　交代选择定性或定量方式、样本规模、采集与分析安排的理由。理由必须有依据。按资料从对象到方法，再到数据处理。完成稿用已发生的语气，计划与已完成步骤分开写。验证抽样与随机分配没有混用。
+- 设计 · *A [design] was used to examine [question] in [setting].*
+- 纳入 · *Participants were eligible if [criterion]. Those with [criterion] were excluded.*
+- 属性 · *Participants had a mean age of [x] years (SD = [s]).* 中位数配相应的分布描述。
+- 伦理 · *[Committee] approved the protocol ([ID]). Participants provided [form of consent].* 仅在相应信息已获确认时使用。
+- 仪器 · *[Variable] was measured with a [model] ([manufacturer]) at [intervals].*
+- 变量 · *[Rate] was calculated by dividing [quantity] by [reference quantity].*
+- 统计 · *We compared [outcome] across [groups] using [test]. Analyses were performed in [software, version].*
+- 若需保留较正式的被动结构 · *[Data] were subjected to [analysis] using [software].* 直接写 *were analyzed using* 通常更短。
+- 定性材料 · *We coded [material] for [features] and grouped the codes into [themes].*
 
-> 已知 18 个车站、4 月每日记录、每站取中位数。*We collected daily counts at 18 stations in April. We then calculated the median daily count for each station.* 不补入记录设备、缺失处理、软件或检验名称。
+### 问卷题干
 
-## U4-W5　问卷文字
+确定所需信息 → 界定答题人 → 选择接触渠道 → 写题 → 排序和版式 → 试读长度 → 预测试 → 定稿。
+- 开放题 · *What factors affected your choice of route last week?* 适合保留参与者自己的解释。
+- 封闭题 · *Which route did you use most often last week?* 选项需适配真实对象，必要时允许其他或不适用。
+- 量表 · *Please indicate how strongly you agree with the following statement. “The timetable was easy to read.”*
+- *Strongly disagree / Disagree / Neither agree nor disagree / Agree / Strongly agree*。保持量表方向，单题只问一个概念。
 
-**问卷设计八步**　界定需要的信息 → 确定目标受访者 → 决定接触渠道 → 拟题 → 排列题目和版式 → 核对长度 → 预测试 → 定稿。起草问卷可按此列出尚待完成的环节，写论文时只报告实际发生的环节。
+### 将笔记改写成连续步骤
 
-**选型**　开放题允许个人解释，需考虑答题负担和编码。封闭题便于比较，需明确选项含义。量表让各题的方向和锚点一致，保留不适用选项的真实含义。*How often did you visit the library in the past seven days?* 与 *What influenced your decision to visit?* 分别收频率与理由。
+笔记 · 两人独立标注 120 份记录。随后讨论分歧。只分析最后确定的标签。
+成稿 · *Two raters independently annotated 120 records. They then discussed discrepancies. Only the final labels were analyzed.*
+动作依次从评定者转向分析对象。没有给出仲裁者或一致性系数时，无需额外补写。
 
-**编辑检查**　分开复合问题，避免诱导。区分草稿、实际使用版、经验证版，回收数不等同于发放总数，也不能无依据计算回收率。
+## 4 · 交稿前默读
+
+- 人、材料和步骤谁是本句主题？被动句是否掩盖了影响研究理解的执行者？
+- 省略关系词和助动词后，修饰对象、时态与逻辑关系是否仍清楚？
+- 各操作的顺序、选择理由和数据处理能否从叙述还原？计划和已实施的步骤是否分开？
