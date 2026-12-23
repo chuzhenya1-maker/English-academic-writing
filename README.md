@@ -135,20 +135,6 @@ $english-academic-writing
 | 写投稿信、致谢和审稿回复 | [投稿通信](references/submission.md) |
 
 <details>
-<summary><strong>单独计算英文摘要词数</strong></summary>
 
-将摘要保存为 UTF-8 编码的 `abstract.txt`，在包含 `SKILL.md` 的目录中运行。此[脚本](scripts/count_words.py)只使用 Python 3 标准库。
-
-```sh
-python scripts/count_words.py abstract.txt
-```
-
-默认计入结构化摘要的小标题，排除文末单列的关键词栏。连字符词和用短破折号连接的范围各算一词。若期刊另有规定，按期刊口径核对。
-
-</details>
-
-提交前请对照研究记录核实数字、引文归属和结论范围。期刊有特定要求时，把格式、拼写或字数限制一起发给 Codex。
-
----
 
 [English-academic-writing v1.0](https://github.com/chuzhenya1-maker/English-academic-writing/releases/tag/v1.0) · [English README](README_EN.md) · [MIT License](LICENSE)
